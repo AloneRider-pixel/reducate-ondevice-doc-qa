@@ -61,3 +61,24 @@ Two changes fixed most of it:
 
 After that, the same model that answered "40" answered "60". The remaining table failure (E03)
 is intermittent rather than fixed, which is why the sheet reports it rather than claiming it.
+
+## 4. If GitHub's web uploader fails at the commit step, stop retrying in that session
+
+The repository was created through GitHub's web UI. The first commit of two files succeeded;
+every later attempt in that session failed at the commit step with an error page, including a
+single 7.2 MB zip, a single 4 KB pair of text files, and a three-file batch. All of them staged
+fine - the upload page listed every file - so the failure was in the web commit, not in the files.
+The cause was not established.
+
+The same web uploader, driven from a different browser session, committed the whole tree without
+a single failure: one commit per folder (root, src, results, notes, docs), each staged and
+committed in one pass.
+
+What to do if you hit the same wall:
+
+1. Do not retry inside the same session. Five attempts discovered the same failure.
+2. Commit from a fresh session, or from a lane that has git access to the account. Either avoids
+   whatever state the failing session was in.
+
+Do not conclude the files are bad or the account is broken. Check the commit history: if the
+earlier commit exists, the account and the credentials are fine.
