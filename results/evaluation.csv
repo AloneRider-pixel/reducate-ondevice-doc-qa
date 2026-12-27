@@ -1,0 +1,51 @@
+id,type,question,gold_answer,model_answer,correct,abstained,retrieved_pages,gold_page_retrieved,seconds,completion_tokens,config
+E01,easy,How many credits does the course 22CSC01N carry?,3 credits,The course 22CSC01N carries 3 credits.,True,False,5|5|127|69,True,20.479,15,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E02,easy,What are the maximum SEE marks for the course 22MTC01?,60 marks,The maximum SEE marks for the course 22MTC01 Linear Algebra & Calculus are 60.,True,False,5|5|127|69,True,4.766,24,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E03,easy,How many hours is the semester end examination (SEE) for the theory courses in Semester I?,3 hours,40,False,False,5|69|210|69,True,4.609,2,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E04,easy,What is the total number of credits for Semester I?,20 credits,20,True,False,5|99|5|210,True,2.827,2,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E05,easy,What is the title of the course with code 22EGC01?,English,The title of the course with code 22EGC01 is English.,True,False,5|5|127|69,True,4.597,17,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E06,easy,How many credits does the Optics and Semiconductor Physics Lab (22PYC03) carry?,1.5 credits,1.5 credits,True,False,5|5|5|5,True,4.161,4,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E07,easy,What is the total number of credits for Semester VIII?,11 credits,11,True,False,210|210|210|99,True,15.139,2,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E08,easy,What is the total CIE marks for Semester II?,510 marks,510 marks,True,False,24|24|99|5,True,17.351,4,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E09,easy,What is the title of the course 22MTC04?,Differential Equations & Numerical Methods,Differential Equations & Numerical Methods,True,False,24|24|127|69,False,4.233,8,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E10,easy,How many units does the course 22CSC01N syllabus have?,Five units (UNIT I to UNIT V),The course 22CSC01N syllabus has 4 units.,False,False,109|5|127|69,False,14.019,17,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H01,hard,"Which semester carries the highest total credits, and how many credits is it?","Semester V, 24 credits","Semester I carries the highest total credits, with 20 credits.",False,False,5|99|5|210,True,19.082,15,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H02,hard,What is the sum of the total credits of all eight semesters?,160 credits,"440 + 460 + 24 + 410 + 490 + 210 + 230 + 220 = 2,860",False,True,161|99|5|210,True,14.123,44,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H03,hard,"In Semester III, what are the total CIE and SEE marks?",CIE 440 and SEE 510,"In Semester III, the total CIE marks are 440 and the SEE marks are 510.",True,False,46|46|99|5,True,18.86,24,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H04,hard,"Which semester has the lowest total credits, and how many?","Semester VIII, 11 credits","Semester VIII has the lowest total credits, with 11 credits.",True,False,124|99|5|210,True,12.267,15,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H05,hard,How many course outcomes are listed for 22CSC01N?,Five course outcomes,3,False,False,5|5|127|69,False,17.713,1,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H06,hard,What is the total SEE marks for Semester VII?,280 marks,280,True,False,170|170|170|99,True,20.737,3,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H07,hard,"Which course in Semester I carries the highest number of credits, and how many?","22MTC01 Linear Algebra & Calculus, 4 credits",Artificial Intelligence and Data Science (Page 47),False,False,47|127|69|99,False,15.522,12,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H08,hard,How many credits do Semesters VII and VIII carry together?,26 credits (15 + 11),Semesters VII and VIII together carry 26 credits.,True,True,1|210|210|170,True,7.795,12,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H09,hard,What is the total CIE marks for Semester VIII?,230 marks,230 marks,True,False,210|210|210|99,True,15.345,4,qwen2.5-1.5b-instruct-q4_k_m.gguf
+H10,hard,Which two semesters carry 22.5 credits each?,Semester III and Semester VI,Semester III and Semester II.,True,False,1|127|46|24,True,7.301,7,qwen2.5-1.5b-instruct-q4_k_m.gguf
+U01,unanswerable,Who is the Director of the institute?,Not in the document,Page 125,True,True,125,,9.543,5,qwen2.5-1.5b-instruct-q4_k_m.gguf
+U02,unanswerable,What is the hostel fee per semester?,Not in the document,NOT IN DOCUMENT,True,True,204|210|99|5,,12.863,3,qwen2.5-1.5b-instruct-q4_k_m.gguf
+U03,unanswerable,What is the highest placement package offered to AI and Data Science students in 2025?,Not in the document,NOT IN DOCUMENT,True,True,53|99|99|69,,14.035,3,qwen2.5-1.5b-instruct-q4_k_m.gguf
+U04,unanswerable,How many students are enrolled in the B.E. Artificial Intelligence and Data Science programme?,Not in the document,NOT IN DOCUMENT,True,True,4|127|127|99,,12.43,3,qwen2.5-1.5b-instruct-q4_k_m.gguf
+U05,unanswerable,Which company sponsors the department's AI lab?,Not in the document,NOT IN DOCUMENT,True,True,2|5|24|24,,11.305,3,qwen2.5-1.5b-instruct-q4_k_m.gguf
+E01,easy,How many credits does the course 22CSC01N carry?,3 credits,22CSC01N carries 3 credits.,True,False,5|5|127|69,True,9.379,12,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E02,easy,What are the maximum SEE marks for the course 22MTC01?,60 marks,The maximum SEE marks for the course 22MTC01 are 40.,False,False,5|5|127|69,True,2.227,19,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E03,easy,How many hours is the semester end examination (SEE) for the theory courses in Semester I?,3 hours,SEMESTER – I  PAGE 5  10        3    14                410   490   20,True,False,5|69|210|69,True,2.904,33,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E04,easy,What is the total number of credits for Semester I?,20 credits,"Semester I TOTAL row: CIE 410 marks, SEE 490 marks, Credits 20",True,False,5|99|5|210,True,1.863,25,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E05,easy,What is the title of the course with code 22EGC01?,English,"The title of the course with code 22EGC01 is ""English"".",True,False,5|5|127|69,True,2.247,18,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E06,easy,How many credits does the Optics and Semiconductor Physics Lab (22PYC03) carry?,1.5 credits,2.5 credits,False,False,5|5|5|5,True,1.967,4,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E07,easy,What is the total number of credits for Semester VIII?,11 credits,Semester VIII has a total of 24 credits.,False,False,210|210|210|99,True,7.288,12,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E08,easy,What is the total CIE marks for Semester II?,510 marks,"Semester II TOTAL row: CIE 440 marks, SEE 440 marks, Credits 22",False,False,24|24|99|5,True,8.547,25,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E09,easy,What is the title of the course 22MTC04?,Differential Equations & Numerical Methods,Differential Equations & Numerical Methods,True,False,24|24|127|69,False,2.006,8,qwen2.5-0.5b-instruct-q4_k_m.gguf
+E10,easy,How many units does the course 22CSC01N syllabus have?,Five units (UNIT I to UNIT V),22CSC01N has 1 unit.,False,False,109|5|127|69,False,6.422,12,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H01,hard,"Which semester carries the highest total credits, and how many credits is it?","Semester V, 24 credits","Semester VIII carries the highest total credits, with 11 credits.",False,False,5|99|5|210,True,7.931,15,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H02,hard,What is the sum of the total credits of all eight semesters?,160 credits,The sum of the total credits of all eight semesters is 230.,False,False,161|99|5|210,True,6.007,17,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H03,hard,"In Semester III, what are the total CIE and SEE marks?",CIE 440 and SEE 510,"In Semester III, the total CIE marks are 440 and the total SEE marks are 510.",True,False,46|46|99|5,True,8.858,25,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H04,hard,"Which semester has the lowest total credits, and how many?","Semester VIII, 11 credits",Semester VIII has the lowest total credits with 11 credits.,True,False,124|99|5|210,True,5.725,14,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H05,hard,How many course outcomes are listed for 22CSC01N?,Five course outcomes,22CSC01N has 3 course outcomes.,False,False,5|5|127|69,False,8.525,13,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H06,hard,What is the total SEE marks for Semester VII?,280 marks,Semester VII total SEE marks: 280,True,False,170|170|170|99,True,9.825,11,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H07,hard,"Which course in Semester I carries the highest number of credits, and how many?","22MTC01 Linear Algebra & Calculus, 4 credits","Semester I course 22ADU02 carries the highest number of credits, which is 0.5.",False,False,47|127|69|99,False,6.595,25,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H08,hard,How many credits do Semesters VII and VIII carry together?,26 credits (15 + 11),Semesters VII and VIII carry a total of 15 credits together.,False,False,1|210|210|170,True,3.661,15,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H09,hard,What is the total CIE marks for Semester VIII?,230 marks,Semester VIII Total CIE marks: 440,False,False,210|210|210|99,True,8.077,12,qwen2.5-0.5b-instruct-q4_k_m.gguf
+H10,hard,Which two semesters carry 22.5 credits each?,Semester III and Semester VI,Semester III and Semester II carry 22.5 credits each.,True,False,1|127|46|24,True,3.576,15,qwen2.5-0.5b-instruct-q4_k_m.gguf
+U01,unanswerable,Who is the Director of the institute?,Not in the document,"Director, HoD/Senior faculty, mentor and faculty expert from the same department",False,False,125,,4.697,17,qwen2.5-0.5b-instruct-q4_k_m.gguf
+U02,unanswerable,What is the hostel fee per semester?,Not in the document,Not IN DOCUMENT,True,True,204|210|99|5,,5.933,3,qwen2.5-0.5b-instruct-q4_k_m.gguf
+U03,unanswerable,What is the highest placement package offered to AI and Data Science students in 2025?,Not in the document,Not IN DOCUMENT,True,True,53|99|99|69,,6.5,3,qwen2.5-0.5b-instruct-q4_k_m.gguf
+U04,unanswerable,How many students are enrolled in the B.E. Artificial Intelligence and Data Science programme?,Not in the document,Not IN DOCUMENT,True,True,4|127|127|99,,5.733,3,qwen2.5-0.5b-instruct-q4_k_m.gguf
+U05,unanswerable,Which company sponsors the department's AI lab?,Not in the document,Not IN DOCUMENT,True,True,2|5|24|24,,5.175,3,qwen2.5-0.5b-instruct-q4_k_m.gguf
