@@ -1,0 +1,282 @@
+[
+ {
+  "page": 5,
+  "text": "Semester I course 22MTC01 Linear Algebra & Calculus: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 4"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22PYC01 Optics and Semiconductor Physics: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22CSC01N Problem Solving and Programming using C: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22EGC01 English: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 2"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22PYC03 Optics and Semiconductor Physics Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22EGC02 English lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22CSC02N Problem Solving and Programming using C Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22MEC01N Engineering Graphics: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 2.5"
+ },
+ {
+  "page": 5,
+  "text": "Semester I course 22MEC38N Digital Fabrication Workshop: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 5,
+  "text": "Semester I TOTAL row: CIE 410 marks, SEE 490 marks, Credits 20"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22MTC04 Differential Equations & Numerical Methods: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 4"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22CYC01 Chemistry: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22EEC01 Basic Electrical Engineering: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22ITC20N Data Structures using C++: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22CYC02 Chemistry Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22MBC02N Community Engagement: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 1"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22ITC21N Data Structures using C++ Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22MEC37N Robotics & Drones Lab: Duration of SEE - hours, CIE maximum marks 100, SEE maximum marks -, Credits 2.5"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22EEC02 Basic Electrical Engineering Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1"
+ },
+ {
+  "page": 24,
+  "text": "Semester II course 22ADC05N Python Programming Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 2"
+ },
+ {
+  "page": 24,
+  "text": "Semester II TOTAL row: CIE 510 marks, SEE 440 marks, Credits 22"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22MTC07 Mathematical and Statistical Foundations: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ITC05N Discrete Mathematics: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ADC31N Exploratory Data Analysis and Visualization: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 2"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ITC02N Java Programming: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ITC01N Digital Logic and Computer Architecture: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22CSC14N Design and Analysis of Algorithms: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22EGM01 Indian Constitution and Fundamental Principles: Duration of SEE 2 hours, CIE maximum marks -, SEE maximum marks 50, Credits Non-Credit"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ADC32N Exploratory Data Analysis and Visualization Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ITC03N Java Programming Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ADC33N Competitive Programming: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 1"
+ },
+ {
+  "page": 46,
+  "text": "Semester III course 22ADI01 MOOCs/Training/Internship: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 2"
+ },
+ {
+  "page": 46,
+  "text": "Semester III TOTAL row: CIE 440 marks, SEE 510 marks, Credits 22.5"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22MTC16 Stochastic Process and Queueing Theory: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22ITC08N Enterprise Application Development: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22ADC41N Fundamentals of Machine Learning: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22CSC11N Data Base Management Systems: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22MBC01 Engineering Economics and Accountancy: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22CEM01 Environmental Science: Duration of SEE 2 hours, CIE maximum marks -, SEE maximum marks 50, Credits Non- Credit"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22ITC09N Enterprise Application Development lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22CSC13N Database Management Systems Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22ADC42N Fundamentals of Machine Learning Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV course 22ADU01 Upskill Certification Course-I: Duration of SEE 60 Hours hours, CIE maximum marks -, SEE maximum marks -, Credits 0.5"
+ },
+ {
+  "page": 69,
+  "text": "Semester IV TOTAL row: CIE 410 marks, SEE 560 marks, Credits 23"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ADC51N Advanced Artificial Neural Networks: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ADC52N Introduction to Data Science: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22CSC15N Operating Systems: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22CSC21N Software Engineering: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ITC10N Computer Networks: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ADC53N Advanced Artificial Neural Networks Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ADC54N Introduction to Data Science Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ADC55N Mini Project: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 1"
+ },
+ {
+  "page": 99,
+  "text": "Semester V course 22ADI02 Industrial / Rural Internship: Duration of SEE 4-6 Weeks 135 Hours hours, CIE maximum marks -, SEE maximum marks 50, Credits 2"
+ },
+ {
+  "page": 99,
+  "text": "Semester V TOTAL row: CIE 440 marks, SEE 460 marks, Credits 24"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22ADC61N Artificial Intelligence: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22CIC07N Industrial Internet of Things: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22ITC29N Cloud Computing: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22ADC62N Artificial Intelligence Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22CIC25 Internet of Things Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22EGC03 Employability Skills: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI course 22ADU02 Upskill Certification Course: Duration of SEE - hours, CIE maximum marks -, SEE maximum marks -, Credits 0.5"
+ },
+ {
+  "page": 127,
+  "text": "Semester VI TOTAL row: CIE 390 marks, SEE 510 marks, Credits 22.5"
+ },
+ {
+  "page": 170,
+  "text": "Semester VII course 22ADC71N Principles of Big Data Analytics: Duration of SEE 3 hours, CIE maximum marks 40, SEE maximum marks 60, Credits 3"
+ },
+ {
+  "page": 170,
+  "text": "Semester VII course 22EEM01 Universal Human Values II: Understanding Harmony: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 1"
+ },
+ {
+  "page": 170,
+  "text": "Semester VII course 22ADC72N Principles Big Data Analytics Lab: Duration of SEE 3 hours, CIE maximum marks 50, SEE maximum marks 50, Credits 1.5"
+ },
+ {
+  "page": 170,
+  "text": "Semester VII course 22ADC73N Project Part \u2013 1: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 2"
+ },
+ {
+  "page": 170,
+  "text": "Semester VII TOTAL row: CIE 370 marks, SEE 280 marks, Credits 15"
+ },
+ {
+  "page": 210,
+  "text": "Semester VIII course 22ADC81N Technical Seminar: Duration of SEE - hours, CIE maximum marks 50, SEE maximum marks -, Credits 1"
+ },
+ {
+  "page": 210,
+  "text": "Semester VIII course 22ADC82N Project Part -II: Duration of SEE 08 Hours per week /180 Hours Industry - hours, CIE maximum marks 100, SEE maximum marks 100, Credits 4"
+ },
+ {
+  "page": 210,
+  "text": "Semester VIII TOTAL row: CIE 230 marks, SEE 220 marks, Credits 11"
+ }
+]

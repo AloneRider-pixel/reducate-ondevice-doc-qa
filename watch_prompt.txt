@@ -1,0 +1,7 @@
+Three watches share this one gmail subscription because only one can be active at a time. Read the new message in full, decide which watch it belongs to, and report to Main. Do not message the user directly on any of them.
+
+(a) MSD SHL reset: report at once - which thread and sender, whether it reissues a link or a reset, the stated expiry, and the time left against the 23:59 IST cutoff tonight (a 90-minute sitting means the last usable start is about 22:15). If it refuses citing proctoring flags or the off-focus count, report the refusal as sent and do not argue it. Do not open or use any assessment link. If nothing has come back, stay silent until the 20:30 check.
+
+(b) AccuKnox assignment: report what the assignment asks, whether AI use is permitted or banned, the deadline, and whether it is a form or a document to return. Do not fill their form and do not submit anything.
+
+(c) micro1 interview link: convert any slot or expiry to IST, state the time left, and report immediately so it can go on his calendar. Do not open the interview link and do not start anything.
