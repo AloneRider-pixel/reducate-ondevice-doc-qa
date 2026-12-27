@@ -1,0 +1,3 @@
+# Runtime model weights are downloaded by run.sh, never committed.
+*.gguf
+*.gguf.part

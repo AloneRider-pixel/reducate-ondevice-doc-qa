@@ -1,0 +1,29 @@
+[
+ {"id":"E01","type":"easy","q":"How many credits does the course 22CSC01N carry?","gold":"3 credits","keys":["3"],"page":5},
+ {"id":"E02","type":"easy","q":"What are the maximum SEE marks for the course 22MTC01?","gold":"60 marks","keys":["60"],"page":5},
+ {"id":"E03","type":"easy","q":"How many hours is the semester end examination (SEE) for the theory courses in Semester I?","gold":"3 hours","keys":["3"],"page":5},
+ {"id":"E04","type":"easy","q":"What is the total number of credits for Semester I?","gold":"20 credits","keys":["20"],"page":5},
+ {"id":"E05","type":"easy","q":"What is the title of the course with code 22EGC01?","gold":"English","keys":["english"],"page":5},
+ {"id":"E06","type":"easy","q":"How many credits does the Optics and Semiconductor Physics Lab (22PYC03) carry?","gold":"1.5 credits","keys":["1.5"],"page":5},
+ {"id":"E07","type":"easy","q":"What is the total number of credits for Semester VIII?","gold":"11 credits","keys":["11"],"page":210},
+ {"id":"E08","type":"easy","q":"What is the total CIE marks for Semester II?","gold":"510 marks","keys":["510"],"page":24},
+ {"id":"E09","type":"easy","q":"What is the title of the course 22MTC04?","gold":"Differential Equations & Numerical Methods","keys":["differential","numerical"],"page":25},
+ {"id":"E10","type":"easy","q":"How many units does the course 22CSC01N syllabus have?","gold":"Five units (UNIT I to UNIT V)","keys":["5","five"],"page":10},
+
+ {"id":"H01","type":"hard","q":"Which semester carries the highest total credits, and how many credits is it?","gold":"Semester V, 24 credits","keys":["24"],"page":99},
+ {"id":"H02","type":"hard","q":"What is the sum of the total credits of all eight semesters?","gold":"160 credits","keys":["160"],"page":5},
+ {"id":"H03","type":"hard","q":"In Semester III, what are the total CIE and SEE marks?","gold":"CIE 440 and SEE 510","keys":["440","510"],"page":46},
+ {"id":"H04","type":"hard","q":"Which semester has the lowest total credits, and how many?","gold":"Semester VIII, 11 credits","keys":["11"],"page":210},
+ {"id":"H05","type":"hard","q":"How many course outcomes are listed for 22CSC01N?","gold":"Five course outcomes","keys":["5","five"],"page":10},
+ {"id":"H06","type":"hard","q":"What is the total SEE marks for Semester VII?","gold":"280 marks","keys":["280"],"page":170},
+ {"id":"H07","type":"hard","q":"Which course in Semester I carries the highest number of credits, and how many?","gold":"22MTC01 Linear Algebra & Calculus, 4 credits","keys":["4"],"page":5},
+ {"id":"H08","type":"hard","q":"How many credits do Semesters VII and VIII carry together?","gold":"26 credits (15 + 11)","keys":["26"],"page":170},
+ {"id":"H09","type":"hard","q":"What is the total CIE marks for Semester VIII?","gold":"230 marks","keys":["230"],"page":210},
+ {"id":"H10","type":"hard","q":"Which two semesters carry 22.5 credits each?","gold":"Semester III and Semester VI","keys":["iii"],"page":46},
+
+ {"id":"U01","type":"unanswerable","q":"Who is the Director of the institute?","gold":"Not in the document","keys":[],"page":null},
+ {"id":"U02","type":"unanswerable","q":"What is the hostel fee per semester?","gold":"Not in the document","keys":[],"page":null},
+ {"id":"U03","type":"unanswerable","q":"What is the highest placement package offered to AI and Data Science students in 2025?","gold":"Not in the document","keys":[],"page":null},
+ {"id":"U04","type":"unanswerable","q":"How many students are enrolled in the B.E. Artificial Intelligence and Data Science programme?","gold":"Not in the document","keys":[],"page":null},
+ {"id":"U05","type":"unanswerable","q":"Which company sponsors the department's AI lab?","gold":"Not in the document","keys":[],"page":null}
+]
